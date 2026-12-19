@@ -1,0 +1,139 @@
+.site .topNav{height:90px;width:min(1250px,94%);justify-content:space-between;gap:16px}
+.site .topNav .logo{width:112px;height:76px;object-fit:cover}
+.site .topNav nav{margin:auto;gap:clamp(12px,1.8vw,30px);font:500 16px Kanit,Arial,sans-serif}
+.site .topNav nav a{padding:10px 0;white-space:nowrap;border-bottom:2px solid transparent;color:#144568}
+.site .topNav nav a:is([aria-current],:hover){color:var(--cta);border-color:#009ce7}
+.site .languages{display:flex;gap:2px;padding:3px;border-radius:24px;background:#eaf5fd}
+.site .languages button{display:block;cursor:pointer;border:none;border-radius:20px;background:none;color:#14517c;font:bold 12px Arial;padding:8px}
+.site .languages [aria-pressed=true]{background:#005da2;color:white}
+.site .quoteLink,.site .rangeHero .wrap>a:first-of-type{background:var(--cta);color:white;border-radius:28px;padding:11px 21px;white-space:nowrap;font-weight:500}
+.site .quoteLink:hover{background:#005da2}
+@media(max-width:1100px){
+.site .topNav{gap:12px;height:78px}
+.site .topNav nav{display:none}
+.site .topNav .logo{width:98px;height:66px}
+.site .topNav button[aria-controls=menu]{display:block;border:none;background:none;color:#005da2;order:4;cursor:pointer}
+.site .topNav button[aria-expanded=true]+nav{display:grid;position:absolute;top:100%;left:-3vw;width:100vw;background:white;padding:15px 6%;gap:4px;z-index:10;box-shadow:0 12px 20px #16394f22}
+.site .languages{margin-left:auto}
+}
+@media(max-width:760px){
+.site .topNav{gap:5px;height:68px}
+.site .topNav .logo{width:69px;height:56px}
+.site .topNav .quoteLink{padding:8px 10px;font-size:13px}
+.site .topNav button[aria-controls=menu]{width:32px;padding:2px}
+.site .languages button{padding:7px 6px}
+}
+.site header {
+  position: sticky;
+  top: 0;
+  background: white;
+  z-index: 30;
+  box-shadow: 0 2px 7px #00375e12;
+}
+.explore {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+}
+.explore button {
+  cursor: pointer;
+  background: none;
+  border: 0;
+  padding: 6px 3px;
+  color: var(--blue);
+}
+.explore button[aria-expanded="true"] svg {
+  transform: rotate(180deg);
+}
+#exploreList {
+  position: absolute;
+  top: calc(100% - 12px);
+  left: 0;
+  width: 100%;
+  background: white;
+  display: grid;
+  grid-template-columns: 1fr 1.15fr 1fr;
+  gap: 24px;
+  padding: 26px;
+  border-top: 3px solid #03a6e5;
+  box-shadow: 0 14px 22px #003b6526;
+}
+.site .topNav #exploreList a {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  white-space: normal;
+  font-size: 15px;
+  font-weight: 400;
+  line-height: 1.35;
+  padding: 8px 0;
+  border: none;
+}
+.site .topNav #exploreList a:first-child {
+  font-size: 18px;
+  font-weight: 500;
+  border-bottom: 1px solid #d8e8f3;
+  margin-bottom: 6px;
+  color: var(--blue);
+}
+#exploreList img {
+  width: 48px;
+  height: 46px;
+  object-fit: contain;
+}
+.site .topNav .companyMark {
+  display:flex;
+  align-items:center;
+  flex:none;
+  color:var(--blue);
+  font:600 22px/1.08 Poppins,Arial,sans-serif;
+  letter-spacing:-.65px;
+  gap:10px;
+}
+.site .topNav .companyMark .logo {width:72px;height:72px}
+@media (min-width:1101px) and (max-width:1320px) {
+  .site .topNav nav {gap:14px;font-size:15px}
+  .site .topNav .companyMark {font-size:18px;gap:5px}
+  .site .topNav .companyMark .logo {width:60px;height:60px}
+  .site .topNav {gap:10px}
+}
+@media(max-width:600px){
+  .site .topNav .companyMark {font-size:15px;gap:4px}
+  .site .topNav .companyMark .logo {width:48px;height:48px}
+  .site .topNav .companyMark span {width:90px}
+}
+@media(max-width:400px){
+  .site .topNav .companyMark {font-size:12px;gap:2px}
+  .site .topNav .companyMark span {width:68px}
+  .site .topNav .companyMark .logo {width:36px;height:36px}
+  .site .topNav .quoteLink {font-size:11px;padding:8px 6px}
+  .site .topNav {gap:3px}
+}
+@media(max-width:1100px){
+ .site .topNav button[aria-expanded=true]+nav {max-height:calc(100dvh - 90px);overflow-y:auto}
+ .site .topNav .explore button {min-width:44px;min-height:44px}
+}
+@media(max-width:600px){
+ .site .topNav .companyMark span {font:600 clamp(11px,3.1vw,15px)/1.12 Arial,sans-serif;letter-spacing:-.35px}
+ .site .topNav .companyMark {flex-shrink:1;min-width:0}
+ .site .topNav .quoteLink {font-size:clamp(10px,2.8vw,13px);padding:9px 6px}
+ .site .languages button {padding:8px 5px}
+}
+
+@media(max-width:1100px){
+  .explore {
+    justify-content: space-between;
+  }
+  .explore button {
+    padding: 10px 18px;
+  }
+  #exploreList {
+    position: static;
+    grid-template-columns: 1fr 1fr;
+    box-shadow: none;
+    background: #eff8ff;
+    gap: 12px;
+    padding: 15px;
+  }
+}
+@media(max-width:767px){#exploreList {grid-template-columns:1fr;gap:22px;padding-block:34px}}

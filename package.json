@@ -1,0 +1,35 @@
+{
+  "name": "solid-intertech",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint src tests",
+    "typecheck": "tsc --noEmit",
+    "test:e2e": "node tests/journey.cjs && node tests/demo.cjs && node tests/home.cjs && node tests/axe.cjs && node tests/regression.cjs && node tests/keyboard.cjs",
+    "test": "npm run test:e2e",
+    "test:fixtures": "node tests/fixtures.cjs"
+  },
+  "dependencies": {
+    "@tailwindcss/postcss": "^4.2.2",
+    "lucide-react": "^0.525.0",
+    "next": "15.4.8",
+    "postcss": "^8.5.9",
+    "react": "19.1.0",
+    "react-dom": "19.1.0",
+    "tailwindcss": "^4.2.2"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "^4.14.1",
+    "@next/eslint-plugin-next": "^15.4.8",
+    "@types/node": "^22.16.5",
+    "@types/react": "^19.1.8",
+    "@types/react-dom": "^19.1.6",
+    "eslint": "^9.39.5",
+    "playwright": "^1.57.0",
+    "typescript": "^5.8.3",
+    "typescript-eslint": "^8.76.0"
+  }
+}

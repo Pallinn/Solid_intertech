@@ -1,0 +1,28 @@
+node_modules/
+.next/
+*.tsbuildinfo
+.env*
+next-env.d.ts
+.playwright-cli/
+.dist/
+!.env.example
+
+# Local assistant settings, prompts and working notes
+.agents/
+.codex/
+.claude/
+.cursor/
+.ai/
+AGENTS.md
+CLAUDE.md
+GEMINI.md
+.cursorrules
+.github/copilot-instructions.md
+*.prompt.md
+*_PROMPT*.md
+DEMO_DEVELOPMENT_PLAN.md
+
+# Local browser captures and reports
+/screenshots/
+/playwright-report/
+/test-results/

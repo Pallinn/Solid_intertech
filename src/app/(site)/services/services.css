@@ -1,0 +1,69 @@
+.servicePage {
+  background: linear-gradient(#edf6fc, white 65%);
+  padding: clamp(28px, 4vw, 62px) 0 6vw;
+  color: #203d52;
+}
+.servicePage .wrap h1 {
+  color: #005da2;
+  text-shadow: none;
+  text-align: center;
+  font-size: clamp(30px, 3vw, 46px);
+  margin: 0 0 1em;
+}
+.servicePage h1::after {
+  content: "";
+  display: block;
+  width: 72px;
+  height: 3px;
+  margin: 12px auto 0;
+  background: #0083ca;
+}
+.serviceChoices {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  background: #d5e5ee;
+  gap: 1px;
+  border: 1px solid #d5e5ee;
+}
+.serviceChoices button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  padding: 20px 6px;
+  font: inherit;
+  font-weight: 500;
+  background: white;
+  color: #005da2;
+  border: 0;
+  cursor: pointer;
+}
+.serviceChoices button:hover { background: #ecf8ff; }
+.serviceChoices button[aria-pressed=true] { background: #005da2; color: white; }
+#serviceInfo {
+  display: grid;
+  grid-template-columns: 48% 1fr;
+  background: white;
+  border-bottom: 1px solid #d5e5ee;
+}
+#serviceInfo img {
+  aspect-ratio: 4 / 3;
+  width: 100%;
+  height: 100%;
+  min-height: 0;
+  object-fit: cover;
+}
+#serviceInfo > div { padding: clamp(24px, 3.4vw, 56px); align-self: center; }
+#serviceInfo h2 { margin: 0; color: #005da2; font-size: clamp(23px, 2vw, 32px); line-height: 1.4; text-wrap: balance; }
+#serviceInfo h3 { margin: 20px 0 0; font-size: 18px; }
+#serviceInfo p { margin: 8px 0 0; line-height: 1.75; }
+#serviceInfo .btn { margin-top: 24px; display: inline-flex; align-items: center; gap: 12px; }
+@media(max-width: 900px) {
+  .serviceChoices button { flex-direction: column; padding: 12px 2px; gap: 6px; font-size: 14px; }
+  #serviceInfo { grid-template-columns: 1fr; }
+  #serviceInfo img { height: clamp(160px, 45vw, 300px); }
+  #serviceInfo > div { padding: 22px 4px 36px; }
+}
+@media(max-width: 650px) {
+  .serviceChoices { grid-template-columns: 1fr 1fr; }
+}

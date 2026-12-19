@@ -1,0 +1,93 @@
+.officePage [id] {
+  scroll-margin-top: 110px;
+}
+.officeRow {
+  display: grid;
+  grid-template-columns: 46fr 54fr;
+  align-items: center;
+  gap: 5%;
+  padding: 44px 0;
+}
+.officeRow:first-child {
+  padding-top: 0;
+}
+.officeRow + .officeRow {
+  border-top: 2px solid #a6cbe3;
+}
+.officeRow > div {
+  min-width: 0;
+}
+.officeRow address {
+  font-style: normal;
+  line-height: 1.65;
+}
+.officeRow address > div,
+.officeLinks,
+.officeLinks a {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.officeRow address > div {
+  align-items: flex-start;
+  margin: 12px 0;
+}
+.officeRow svg {
+  width: 19px;
+  height: 19px;
+  flex: none;
+}
+.officeRow address svg {
+  color: var(--blue);
+  margin-top: 4px;
+}
+.site .officeRow a:not(.btn) {
+  color: #005da2;
+  overflow-wrap: anywhere;
+}
+.officeRow a:hover {
+  text-decoration: underline;
+}
+.officeRow address a[href^="tel"] {
+  white-space: nowrap;
+}
+.officeRow iframe {
+  width: 100%;
+  min-width: 0;
+  height: 335px;
+  border: 1px solid #d4e3ec;
+  border-radius: 6px;
+  background: #edf6fc;
+}
+.officeLinks {
+  flex-wrap: wrap;
+  gap: 16px;
+  margin-top: 26px;
+}
+.site .officeLinks a {
+  display: inline-flex;
+  gap: 8px;
+}
+.site .officeLinks .btn {
+  background: #0074b9;
+}
+.officeInquiry {
+  align-items: start;
+  line-height: 2;
+}
+@media (max-width: 850px) {
+  .officeRow {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 24px;
+    padding: 30px 0;
+  }
+  .officeRow iframe {
+    height: 265px;
+  }
+  .officeLinks {
+    font-size: 14px;
+  }
+  .officeInquiry form {
+    line-height: 1.5;
+  }
+}
